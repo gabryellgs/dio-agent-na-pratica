@@ -78,20 +78,20 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1149" height="725" alt="image" src="https://github.com/user-attachments/assets/b71c33c5-9da4-4175-8e36-e1ae6305050c" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1149" height="725" alt="image" src="https://github.com/user-attachments/assets/63390ec1-320d-4510-9836-8b72bedaea92" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="995" height="696" alt="image" src="https://github.com/user-attachments/assets/6d08b417-5b38-4811-978d-956d5f385d51" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="874" height="728" alt="image" src="https://github.com/user-attachments/assets/182dc76e-4c1b-4c40-b5c4-d39b023f53d6" />
+
 
 ### Como foi para você
-
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Já tinha configurado agentes de IA outras vezes, então não foi o setup que me surpreendeu foi ver como o DIO Agent organiza o próprio conhecimento. As skills são arquivos de instruções que ele consulta só quando precisa, em vez de um prompt gigante, e isso eu ainda não tinha visto funcionando de perto.
